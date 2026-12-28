@@ -1,0 +1,8 @@
+"issue_scenario","before_v452","after_fix"
+"1. ggtree#685 facet_widths(p, c(Tree=2.3, Richness=0.85, Mass=0.85)) on ggplot2 4.0+","WARN: replacement length mismatch; widths = 1.4:1:1","0 warnings; exact widths = 1.4:2.6:0.8"
+"2. ggtree#685 facet_widths() on 2x3 multi-row facet_grid(am ~ cyl)","WARN: only col 1 scaled; cols 2..3 ignored","0 warnings; exact 1 : 2 : 3 column widths across all rows"
+"3. ggtree#685 facet_widths() with named character facet_wrap(~.id)","ERROR/broken: panel_col_levels() returns NULL on character column & facet_wrap","0 warnings; resolves character & facet_wrap column names accurately"
+"4. ggtree#685 facet_labeller() on align='x' & 2D facet_grid(rows ~ cols)","Flattens align='x' rows into cols & wipes unmapped 2D row strip labels to NA","Preserves align='x' vertical free_y AND keeps all unmapped 2D row/col strip labels intact"
+"5. ggtree#603 geom_cladelab() / geom_hilight() / geom_striplab() on treedataList & custom non-.id columns","100% CPU INFINITE LOOP (timeout exit=124)","Builds cleanly in 1011.0 ms across .id and arbitrary custom/2D facet columns"
+"6. ggtree#603 colliding node IDs (n10, n13), caller-frame aes(subset=...), & multi-tree geom_tiplab()","9-row Cartesian ghost labels + subset scoping crash + backwards-flipped Panel 2 tip labels","Exact 5 isolated clade labels, quosure-safe subset, order-preserving merge, PANEL-scoped tiplab"
+"7. Clade geometry builder runtime (1,500 / 3,000 tips, K = 60 clades, text + bar)","185.0 / 1881.0 ms (2K per-node offspring scans + mapply rbind)","21.0 / 24.0 ms (8.8x / 78.4x faster via single-pass offspring_bulk + direct LUT)"
