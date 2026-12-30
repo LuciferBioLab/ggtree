@@ -1,0 +1,17 @@
+ggtree v4.5.2.009 Learn more at https://yulab-smu.top/contribution-tree-data/
+
+Please cite:
+
+Shuangbin Xu, Lin Li, Xiao Luo, Meijun Chen, Wenli Tang, Li Zhan, Zehan
+Dai, Tommy T. Lam, Yi Guan, Guangchuang Yu. Ggtree: A serialized data
+object for visualization of a phylogenetic tree and annotation data.
+iMeta 2022, 1(4):e56. doi:10.1002/imt2.56
+rectangular OK
+slanted OK
+circular OK
+Scale for y is already present.
+Adding another scale for y, which will replace the existing scale.
+fan OK
+"daylight" method was used as default layout for unrooted tree.
+unrooted OK
+spiral OK

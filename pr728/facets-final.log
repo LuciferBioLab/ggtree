@@ -1,0 +1,16 @@
+[1] ‘1.34.0’
+ggtree v4.5.2.009 Learn more at https://yulab-smu.top/contribution-tree-data/
+
+Please cite:
+
+Guangchuang Yu, Tommy Tsan-Yuk Lam, Huachen Zhu, Yi Guan. Two methods
+for mapping and visualizing associated data on phylogeny using ggtree.
+Molecular Biology and Evolution. 2018, 35(12):3041-3043.
+doi:10.1093/molbev/msy194
+facet-align: .....
+facet-shared-columns: .
+facet-widths-and-join-perf: ...........................................................
+
+══ DONE ════════════════════════════════════════════════════════════════════════
+ passed  failed   error skipped warning 
+     65       0       0       0       0 
