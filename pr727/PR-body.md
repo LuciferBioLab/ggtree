@@ -21,7 +21,15 @@ In the [review example](https://github.com/YuLab-SMU/ggtree/pull/727#issuecommen
 
 The benchmark checks equal bounds for 60 internal nodes on a seeded 3,000-tip tree. Across five iterations the median was 886 ms for individual offspring queries and 192 ms for the bulk helper. These measure the two bounds algorithms only. Both versions in the image already use bulk queries.
 
-## Tests
+## Second review (f6cfe2d)
+
+The annotation join now keeps unmatched rows through subset evaluation. Retained invalid nodes still raise an error. Missing facet values and the literal string `"NA"` get distinct keys in both single and composite groups.
+
+[300 DPI comparison](https://raw.githubusercontent.com/LuciferBioLab/ggtree/dc1c678c519970662d785cedb2532332d0bca375/pr727/review2.png) · [Reproduction script](https://github.com/LuciferBioLab/ggtree/blob/dc1c678c519970662d785cedb2532332d0bca375/pr727/review2.R)
+
+The targeted tests passed 168 assertions with tidytree 0.5.0. The full suite passed 759 assertions with tidytree 0.5.0.003. Both runs had zero failures, errors or skips and the existing `label.size` warning.
+
+## Earlier tests (c9fb0f1)
 
 R 4.5.2, ggplot2 4.0.5, tidytree 0.5.0 and treeio 1.34.0 on Ubuntu 24.04.
 
