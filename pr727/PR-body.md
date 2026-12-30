@@ -25,7 +25,9 @@ The benchmark checks equal bounds for 60 internal nodes on a seeded 3,000-tip tr
 
 The annotation join now keeps unmatched rows through subset evaluation. Retained invalid nodes still raise an error. Missing facet values and the literal string `"NA"` get distinct keys in both single and composite groups.
 
-[300 DPI comparison](https://raw.githubusercontent.com/LuciferBioLab/ggtree/dc1c678c519970662d785cedb2532332d0bca375/pr727/review2.png) · [Reproduction script](https://github.com/LuciferBioLab/ggtree/blob/dc1c678c519970662d785cedb2532332d0bca375/pr727/review2.R)
+![Subset and missing facet fixes, 300 DPI](https://raw.githubusercontent.com/LuciferBioLab/ggtree/dc1c678c519970662d785cedb2532332d0bca375/pr727/review2.png)
+
+[Reproduction script](https://github.com/LuciferBioLab/ggtree/blob/dc1c678c519970662d785cedb2532332d0bca375/pr727/review2.R)
 
 The targeted tests passed 168 assertions with tidytree 0.5.0. The full suite passed 759 assertions with tidytree 0.5.0.003. Both runs had zero failures, errors or skips and the existing `label.size` warning.
 
