@@ -1,0 +1,17 @@
+ggtree v4.5.2.009 Learn more at https://yulab-smu.top/contribution-tree-data/
+
+Please cite:
+
+Guangchuang Yu, Tommy Tsan-Yuk Lam, Huachen Zhu, Yi Guan. Two methods
+for mapping and visualizing associated data on phylogeny using ggtree.
+Molecular Biology and Evolution. 2018, 35(12):3041-3043.
+doi:10.1093/molbev/msy194
+rectangular OK
+slanted OK
+circular OK
+Scale for y is already present.
+Adding another scale for y, which will replace the existing scale.
+fan OK
+"daylight" method was used as default layout for unrooted tree.
+unrooted OK
+spiral OK
